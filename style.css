@@ -1,0 +1,65 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-color: white;
+}
+#left-column{
+    width: 60%;
+    float: left;
+    background-color: pink;
+}
+.right{
+    display: block;
+    width: 50%;
+    background-color: purple;
+}
+#right-column img{    
+    width: 230px;
+    margin-left:140px;
+    margin-top: 100px;
+    background-color: aqua;
+}
+img#logo{
+    position: fixed;
+    width: 150px;
+    bottom: 20px;
+    right: 10px;
+}
+.robo-world{
+    position: absolute;    
+    width: 100%; 
+}
+.robo-girl{
+    position: absolute;
+    margin-top:-800px;
+    margin-left: 40%;
+}
+.home-page{ 
+    position: relative;
+    width: 100%;
+    height:100vh;
+}
+.banner-text {
+    position: absolute;
+    top: 5%;
+    left: 20%;
+    color: white;
+    padding: 20px;
+    font-size: 70px;
+}
+.banner-card button {
+    text-transform: capitalize;
+    cursor: pointer;
+    color: rgb(246, 4, 193);
+    width: 30%;
+    height: 50px;
+    font-size: 26px;
+    font-weight: 600;
+    margin-left: 39%;
+    margin-top: 105%;
+    border-radius: 10px;
+    border: silver ;
+    box-shadow: 0 0 30px #f9f2ec ;
+    background: linear-gradient(180deg,rgb(166, 122, 238),beige,rgb(166, 122, 238));
+} 
